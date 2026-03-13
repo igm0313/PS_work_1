@@ -4,7 +4,7 @@ int addNewClass(struct st_class* c[], int csize){
 // Caution : Don't allow the duplicate class code.
 // You must complete this function.
 
-	struct st_class* p = (struct st_class*)malloc(sizeof(struct st_class));
+	struct st_class* p = (struct st_class*)malloc(sizeof(struct st_class)); // 새로운 클래스를 추가하기 위한 새로운 구조체 
 
 	printf(">> code number > ");
 	scanf("%d", &(p->code));

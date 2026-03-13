@@ -2,14 +2,14 @@
 
 int applyMyClasses(int my[], int msize, struct st_class* c[], int csize){ //myclass - 내 배열, mycount - 내 과목 수, classes - 구조체, count - 총 과목 수
 	
-	int code;
+	int code; // 입력받을 정수형 변수 선언
 	printf("Enter the class code\n");
-	scanf("%d",&code);
+	scanf("%d",&code); // 클래스 코드 입력
 	for (int j=0; j < csize; j++){
-		if(code == c[j]->code) break;
-		else if(j == csize-1){
+		if(code == c[j]->code) return msize; // 중복된다면 탈출
+		else if(j == csize-1){ // j가 끝까지 탐색해도 없을 때
 			printf("class code is wrong\n");
-			return msize;
+			return msize; // 탈출
 		}
 	}
 	for (int i=0 ; i < csize; i++){
@@ -25,9 +25,9 @@ int applyMyClasses(int my[], int msize, struct st_class* c[], int csize){ //mycl
 				} 
 				else if(j==msize-1){ //중복되지 않으면 추가
 					printf("the class add your schedule\n");
-					my[msize]= code;
-					msize += 1;
-					return msize;
+					my[msize]= code; // 내 장바구니에 과목 담기
+					msize += 1; //과목이 추가되었으니 갯수를 1 늘리고
+					return msize; //리턴
 				}
 			}
 		}
