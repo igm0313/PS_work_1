@@ -1,9 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
-
-void saveMyClass(int my[], int msize, struct st_class* c[], int csize); // Save my classes
-
 struct st_class{
 	int code;		// class code
 	char name[30]; 	// class name
@@ -11,4 +8,6 @@ struct st_class{
 	int grading;	// grading (1:A+~F, 2:P/F)
 };
 
-char kname[2][10] = {"A+~F", "P/F"};
+char kname[2][10];
+
+void saveMyClass(int my[], int msize, struct st_class* c[], int csize); // Save my classes

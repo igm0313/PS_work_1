@@ -4,11 +4,11 @@
 #include <stdlib.h>
 #include <string.h>
 #include <time.h>
-#include "add.c"
-#include "apply.c"
-#include "edit.c"
-#include "print.c"
-#include "save.c"
+#include "add.h"
+#include "apply.h"
+#include "edit.h"
+#include "print.h"
+#include "save.h"
 
 struct st_class{
 	int code;		// class code
