@@ -1,2 +1,2 @@
-make : main.c add.o apply.o edit.o print.o save.o
-	gcc -o $^
+work : main.o add.o apply.o edit.o print.o save.o
+	gcc -o work $^

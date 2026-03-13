@@ -4,6 +4,8 @@ void editClass(struct st_class* c[], int csize){
 	struct st_class* p = (struct st_class*)malloc(sizeof(struct st_class)); //p 공간 할당;
 	int code;
 	int t=0;
+	char cname[2][10];
+
 	printf(">> Enter a code of class > ");
 	scanf("%d", &code); // 과목 코드를 받음
 
@@ -22,13 +24,14 @@ void editClass(struct st_class* c[], int csize){
 		return;
 	}
 
-	printf("> Current: [%d] %s [credits %d - %s]\n",p->code, p->name, p->unit, kname[p->grading-1]);
+	printf("> Current: [%d] %s [credits %d - %s]\n",c[num]->code, c[num]->name, c[num]->unit, cname[c[num]->grading-1]);
 	printf("> Enter new class name > ");
 	scanf("%s", p->name);
 	printf("> Enter new credits > ");
 	scanf("%d", &(p->unit));
 	printf("> Enter new grading(1:Grade, 2: P/F) > ");
 	scanf("%d", &(p->grading));
+	p->code = code;
 
 	c[num] = p; //교체
 

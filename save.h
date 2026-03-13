@@ -8,6 +8,4 @@ struct st_class{
 	int grading;	// grading (1:A+~F, 2:P/F)
 };
 
-char kname[2][10];
-
 void saveMyClass(int my[], int msize, struct st_class* c[], int csize); // Save my classes

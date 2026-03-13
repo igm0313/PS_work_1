@@ -9,6 +9,6 @@ struct st_class{
 	int grading;	// grading (1:A+~F, 2:P/F)
 };
 
-char kname[2][10];
+
 
 int addNewClass(struct st_class* c[], int csize);
