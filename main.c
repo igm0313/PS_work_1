@@ -26,7 +26,7 @@ void findClasses(char* name, struct st_class* c[], int csize); // Search a class
 void saveAllClasses(struct st_class* c[], int csize); // Save all class list
 
 // Functions for making
-void printMyClasses(int my[], int msize, struct st_class* c[], int csize); // Print my classes
+
 void saveMyClass(int my[], int msize, struct st_class* c[], int csize); // Save my classes
 
 
@@ -129,20 +129,6 @@ void findClasses(char* name, struct st_class* c[], int csize){
 	printf("%d classes found.\n", count);
 }
 
-// You must complete these functions.
-
-
-
-
-
-// You must make all these functions.
-
-void printMyClasses(int my[], int msize, struct st_class* c[], int csize){
-
-
-	
-
-}
 
 void saveMyClass(int my[], int msize, struct st_class* c[], int csize){
 
