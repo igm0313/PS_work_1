@@ -1,9 +1,7 @@
-// Functions for modifying
-
-void editClass(struct st_class* c[], int csize); // Modify a class in the list
+#include "edit.h"
 
 void editClass(struct st_class* c[], int csize){
-		struct st_class* p = (struct st_class*)malloc(sizeof(struct st_class)); //p 공간 할당;
+	struct st_class* p = (struct st_class*)malloc(sizeof(struct st_class)); //p 공간 할당;
 	int code;
 	int t=0;
 	printf(">> Enter a code of class > ");

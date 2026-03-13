@@ -1,4 +1,4 @@
-int applyMyClasses(int my[], int msize, struct st_class* c[], int csize); // Apply a class
+#include "apply.h"
 
 int applyMyClasses(int my[], int msize, struct st_class* c[], int csize){ //myclass - 내 배열, mycount - 내 과목 수, classes - 구조체, count - 총 과목 수
 	

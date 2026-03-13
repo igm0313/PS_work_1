@@ -1,4 +1,4 @@
-void printMyClasses(int my[], int msize, struct st_class* c[], int csize); // Print my classes
+#include "print.h"
 
 void printMyClasses(int my[], int msize, struct st_class* c[], int csize){ //내가 수강신청한 과목의 모든 정보를 출력한다
 	for (int i=0; i<msize; i++){

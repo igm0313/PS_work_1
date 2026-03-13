@@ -1,4 +1,4 @@
-int addNewClass(struct st_class* c[], int csize); // Add a class into the list
+#include "add.h"
 
 int addNewClass(struct st_class* c[], int csize){
 // Caution : Don't allow the duplicate class code.

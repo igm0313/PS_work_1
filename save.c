@@ -1,4 +1,4 @@
-void saveMyClass(int my[], int msize, struct st_class* c[], int csize); // Save my classes
+#include "save.h"
 
 void saveMyClass(int my[], int msize, struct st_class* c[], int csize){
 	

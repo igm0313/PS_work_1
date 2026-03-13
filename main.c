@@ -27,7 +27,7 @@ void saveAllClasses(struct st_class* c[], int csize); // Save all class list
 
 // Functions for making
 
-void saveMyClass(int my[], int msize, struct st_class* c[], int csize); // Save my classes
+
 
 
 int main(void) {
@@ -127,12 +127,4 @@ void findClasses(char* name, struct st_class* c[], int csize){
 		}
 	}
 	printf("%d classes found.\n", count);
-}
-
-
-void saveMyClass(int my[], int msize, struct st_class* c[], int csize){
-
-
-
-	
 }
