@@ -1,4 +1,3 @@
-401 Capstone1 4 A+~F
-208 Project 3 P/F
-113 Ehtics 1 P/F
-All : 3 classes, 8 credits (A+~F 4 credits, P/F 4 credits)
+101 Math 1 A+~F
+102 CodingStudio 1 P/F
+All : 2 classes, 2 credits (A+~F 1 credits, P/F 1 credits)

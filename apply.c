@@ -5,13 +5,15 @@ int applyMyClasses(int my[], int msize, struct st_class* c[], int csize){ //mycl
 	int code; // 입력받을 정수형 변수 선언
 	printf("Enter the class code\n");
 	scanf("%d",&code); // 클래스 코드 입력
-	for (int j=0; j < csize; j++){
-		if(code == c[j]->code) return msize; // 중복된다면 탈출
-		else if(j == csize-1){ // j가 끝까지 탐색해도 없을 때
+
+	for (int k=0; k < csize; k++){
+		if(code == c[k]->code) break; // 매치되면 반복문 벗어나기
+		else if(k == csize-1){ // j가 끝까지 탐색해도 없을 때
 			printf("class code is wrong\n");
 			return msize; // 탈출
 		}
 	}
+
 	for (int i=0 ; i < csize; i++){
 		if(msize == 0 && code == c[i]->code){ //현재 담고있는 과목이 없고, 구조체 안에 과목이 존재할 때
 			my[msize] = code;
